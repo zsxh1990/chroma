@@ -6,7 +6,7 @@ built entirely on top of object storage.  It relies upon the atomicity of object
 the If-Match header.  This allows us to create a log entirely on top of object storage without any
 other sources of locking or coordination.
 
-This log is designed to provide high throughput with a single writer and multiple readers, but it will remain correct and available even if multiple writers are present. Mostly this is intended to recover from a crashed or underperforming writer without risking the correctness of the log. 
+This log is designed to provide high throughput with a single writer and multiple readers, but it will remain correct and available even if multiple writers are present. Mostly this is intended to recover from a crashed or underperforming writer without risking the correctness of the log.
 
 # Design
 
